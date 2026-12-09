@@ -2,43 +2,50 @@ import os
 import pytest
 
 PUNTEGGI_TEST = {
-    # --- Fascia 1: Liste singole (6 punti ciascuno = 30 punti) ---
-    "test_trova_minimo_base": 3,
-    "test_trova_minimo_random": 3,
+    # --- Fascia 1: Liste singole (4 punti ciascuno = 20 punti) ---
+    "test_trova_minimo_base": 2,
+    "test_trova_minimo_random": 2,
 
-    "test_trova_massimo_base": 3,
-    "test_trova_massimo_random": 3,
+    "test_trova_massimo_base": 2,
+    "test_trova_massimo_random": 2,
 
-    "test_calcola_media_base": 3,
-    "test_calcola_media_random": 3,
+    "test_calcola_media_base": 2,
+    "test_calcola_media_random": 2,
 
-    "test_elimina_elemento_base": 3,
-    "test_elimina_elemento_random": 3,
+    "test_elimina_elemento_base": 2,
+    "test_elimina_elemento_random": 2,
 
-    "test_inserisci_elemento_base": 3,
-    "test_inserisci_elemento_random": 3,
+    "test_inserisci_elemento_base": 2,
+    "test_inserisci_elemento_random": 2,
 
-    # --- Fascia 2: Filtri e stringhe (9 punti ciascuno = 18 punti) ---
-    "test_somma_pari_base": 4,
-    "test_somma_pari_random": 5,
+    # --- Fascia 2: Filtri e stringhe (6 punti ciascuno = 12 punti) ---
+    "test_somma_pari_base": 3,
+    "test_somma_pari_random": 3,
 
-    "test_conta_vocali_base": 4,
-    "test_conta_vocali_random": 5,
+    "test_conta_vocali_base": 3,
+    "test_conta_vocali_random": 3,
 
-    # --- Fascia 3: Liste parallele (14 punti ciascuno = 42 punti) ---
-    "test_studente_migliore_base": 7,
-    "test_studente_migliore_random": 7,
+    # --- Fascia 3: Liste parallele (10 punti ciascuno = 30 punti) ---
+    "test_studente_migliore_base": 5,
+    "test_studente_migliore_random": 5,
 
-    "test_filtra_sufficienze_base": 7,
-    "test_filtra_sufficienze_random": 7,
+    "test_filtra_sufficienze_base": 5,
+    "test_filtra_sufficienze_random": 5,
 
-    "test_calcola_spesa_totale_base": 7,
-    "test_calcola_spesa_totale_random": 7,
+    "test_calcola_spesa_totale_base": 5,
+    "test_calcola_spesa_totale_random": 5,
 
-    # --- Qualità del codice e vincoli (10 punti) ---
-    "test_divieto_funzioni_builtin": 5,
+    # --- Fascia 4: Gestione File (15 punti ciascuno = 30 punti) ---
+    "test_scrivi_lista_su_file_base": 7,
+    "test_scrivi_lista_su_file_random": 8,
+
+    "test_leggi_lista_da_file_base": 7,
+    "test_leggi_lista_da_file_random": 8,
+
+    # --- Qualità del codice e vincoli (8 punti) ---
+    "test_divieto_funzioni_builtin": 4,
     "test_presenza_docstring": 2,
-    "test_presenza_commenti": 3,
+    "test_presenza_commenti": 2,
 }
 
 risultati = {}
