@@ -14,6 +14,8 @@ from esercizi import (
     studente_migliore,
     filtra_sufficienze,
     calcola_spesa_totale,
+    scrivi_lista_su_file,
+    leggi_lista_da_file,
 )
 
 # --- 1. Test trova_minimo ---
@@ -156,7 +158,46 @@ def test_calcola_spesa_totale_random():
         assert math.isclose(calcola_spesa_totale(prezzi, quantita), atteso)
 
 
-# --- Controllo presenza Docstring su tutte le 10 funzioni ---
+# --- 11. Test scrivi_lista_su_file ---
+def test_scrivi_lista_su_file_base(tmp_path):
+    file_test = tmp_path / "uscita.txt"
+    scrivi_lista_su_file(str(file_test), ["mela", "pera", "banana"])
+    assert file_test.read_text(encoding="utf-8").strip() == "mela,pera,banana"
+
+    file_vuoto = tmp_path / "vuoto.txt"
+    scrivi_lista_su_file(str(file_vuoto), [])
+    assert file_vuoto.exists()
+    assert file_vuoto.read_text(encoding="utf-8") == ""
+
+def test_scrivi_lista_su_file_random(tmp_path):
+    for i in range(5):
+        file_rnd = tmp_path / f"test_{i}.txt"
+        dati = [random.randint(1, 100) for _ in range(8)]
+        scrivi_lista_su_file(str(file_rnd), dati)
+        atteso = ",".join(str(x) for x in dati)
+        assert file_rnd.read_text(encoding="utf-8").strip() == atteso
+
+
+# --- 12. Test leggi_lista_da_file ---
+def test_leggi_lista_da_file_base(tmp_path):
+    file_test = tmp_path / "ingresso.txt"
+    file_test.write_text("rosso,verde,blu\n", encoding="utf-8")
+    assert leggi_lista_da_file(str(file_test)) == ["rosso", "verde", "blu"]
+
+    file_vuoto = tmp_path / "vuoto.txt"
+    file_vuoto.write_text("", encoding="utf-8")
+    assert leggi_lista_da_file(str(file_vuoto)) == []
+
+def test_leggi_lista_da_file_random(tmp_path):
+    parole = ["alpha", "beta", "gamma", "delta", "epsilon", "zeta"]
+    for i in range(5):
+        file_rnd = tmp_path / f"read_{i}.txt"
+        scelte = [random.choice(parole) for _ in range(6)]
+        file_rnd.write_text(",".join(scelte), encoding="utf-8")
+        assert leggi_lista_da_file(str(file_rnd)) == scelte
+
+
+# --- Controllo presenza Docstring su tutte le 12 funzioni ---
 def test_presenza_docstring():
     funzioni = (
         esercizi.trova_minimo,
@@ -169,6 +210,8 @@ def test_presenza_docstring():
         esercizi.studente_migliore,
         esercizi.filtra_sufficienze,
         esercizi.calcola_spesa_totale,
+        esercizi.scrivi_lista_su_file,
+        esercizi.leggi_lista_da_file,
     )
     for func in funzioni:
         doc = func.__doc__
