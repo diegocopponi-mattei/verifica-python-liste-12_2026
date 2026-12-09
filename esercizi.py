@@ -90,3 +90,23 @@ def calcola_spesa_totale(prezzi: list[float], quantita: list[int]) -> float:
     """
     # TODO: Scrivi qui il tuo codice
     pass
+
+
+def scrivi_lista_su_file(percorso_file: str, elementi: list) -> None:
+    """
+    Scrive nel file indicato da 'percorso_file' tutti gli elementi della lista
+    separati da una virgola (es. "mela,pera,banana" oppure "10,20,30").
+    Se la lista è vuota, crea comunque un file vuoto.
+    """
+    # TODO: Scrivi qui il tuo codice
+    pass
+
+
+def leggi_lista_da_file(percorso_file: str) -> list[str]:
+    """
+    Legge il contenuto del file indicato da 'percorso_file' (valori separati da virgola,
+    anche su una sola riga) e restituisce una lista di stringhe pulite da eventuali
+    spazi o ritorni a capo. Se il file è vuoto, restituisce [].
+    """
+    # TODO: Scrivi qui il tuo codice
+    pass
