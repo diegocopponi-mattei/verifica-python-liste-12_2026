@@ -1,4 +1,4 @@
-# Verifica Pratica di Python — Liste e Liste Parallele
+# Verifica Pratica di Python — Liste, Liste Parallele e File
 
 ## Come iniziare
 1. Clicca sul pulsante verde **Use this template > Create a new repository** in alto a destra.
@@ -8,7 +8,7 @@
 
 ## Svolgimento e Regole
 * Scrivi le tue soluzioni esclusivamente nel file `esercizi.py`, senza modificare le firme delle funzioni né cancellare le docstring iniziali.
-* **Funzioni vietate:** non è consentito usare `min()`, `max()`, `sum()` e `sorted()`. Puoi invece usare i metodi delle liste (come `.append()`, `.remove()`, `.insert()`).
+* **Funzioni vietate:** non è consentito usare `min()`, `max()`, `sum()` e `sorted()`. Puoi invece usare i metodi delle liste (come `.append()`, `.remove()`, `.insert()`, `.split()`, `.join()`).
 * **Commenti:** inserisci almeno **6 commenti** (`# ...`) nel codice per spiegare i passaggi logici principali.
 * **Integrità:** non modificare `test_esercizi.py`, `conftest.py` o la cartella `.github/`, pena l'annullamento automatico della verifica.
 
