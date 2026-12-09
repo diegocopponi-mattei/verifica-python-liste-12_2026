@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Scarica il codice del repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Controllo scadenza verifica
         run: |
@@ -29,7 +29,7 @@ jobs:
           echo "85a3f5f8c30b5d123f136812675c96469647394de5b70e8841dd22d76dcd38f1  conftest.py" | sha256sum -c -
 
       - name: Configura Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
